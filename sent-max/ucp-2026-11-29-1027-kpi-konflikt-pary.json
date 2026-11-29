@@ -1,0 +1,19 @@
+{
+  "id": "ucp-2026-11-29-1027-kpi-konflikt-pary",
+  "channel": "НППЦП",
+  "tg_chat_id": "@nscspr",
+  "tg_link": "https://t.me/nscspr/353",
+  "max_chat_id": "-80763895561532",
+  "file": "scheduled-ucp-done/2026-11-29-1027-kpi-konflikt-pary.json",
+  "max_mid": "mid.ffffb68bb0b1c2c401a22633ec7e1983",
+  "max_url": null,
+  "parts": [
+    {
+      "max_mid": "mid.ffffb68bb0b1c2c401a22633ec7e1983",
+      "max_url": null,
+      "attempts": 1
+    }
+  ],
+  "published_at": "2026-11-29T07:27:40.156401+00:00",
+  "published_by": "max-publisher (Россия)"
+}
