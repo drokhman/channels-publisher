@@ -1,0 +1,32 @@
+{
+  "steps": [
+    {
+      "action": "photo",
+      "image": "commands-ucp-media/img-mark30.jpg",
+      "text_html": "",
+      "max_text_html": "<b>Завтра маркировка меняется сразу для трёх групп. Что заметит склад</b>\n\nС 1 декабря:\n• мука, крупы, рис, бобовые и смеси — производители и импортёры обязаны наносить коды (<a href=\"https://kontur-center.ru/news/markirovka/markirovka-s-1-dekabrya-2026-goda-chto-dobavili-v-spisok-obyazatelnyh-tovarov/\">Контур</a>, <a href=\"https://club.klerk.ru/t/markirovka-s-1-dekabrya-2026-klyuchevye-izmeneniya/1264841\">Клерк</a>);\n• корма для животных — в УПД нужен код каждой упаковки или код агрегата, но только для кормов, произведённых с 1 декабря (<a href=\"https://club.klerk.ru/t/markirovka-s-1-dekabrya-2026-klyuchevye-izmeneniya/1264841\">Клерк</a>, <a href=\"https://saby.ru/articles/marking/izmeneniya_markirovka_dekabr_2026\">Saby</a>);\n• радиоэлектроника — немаркированные остатки продавать нельзя, отгрузки только через ЭДО с кодами, сканирование на кассе — с 1 марта 2027 года (<a href=\"https://club.klerk.ru/t/markirovka-s-1-dekabrya-2026-klyuchevye-izmeneniya/1264841\">Клерк</a>, <a href=\"https://www.iservice.ru/news/234-vazhnye-izmenenija-v-markirovke-chto-uchest-s-1-dekabrja-2026-goda.html\">iService</a>).\n\n<b>Где будет узкое место</b>\nНе на кассе, а на приёмке. Корма какое-то время пойдут двумя потоками: старые партии по старым правилам, новые — с кодами в документе. Если поставщик не агрегирует коробки и паллеты, приёмщику придётся сканировать каждую упаковку.\n\n<b>Что сделать</b>\n1️⃣ Спросить у поставщиков кормов, будут ли они передавать коды агрегатов, а не только упаковок.\n2️⃣ Развести на приёмке партии до и после 1 декабря, чтобы не путать документы.\n\nДанные: Контур, Клерк, Saby, iService.\n\n#НППЦП #склад #закупки"
+    },
+    {
+      "action": "send",
+      "text_html": "<b>Завтра маркировка меняется сразу для трёх групп. Что заметит склад</b>\n\nС 1 декабря:\n• мука, крупы, рис, бобовые и смеси — производители и импортёры обязаны наносить коды (<a href=\"https://kontur-center.ru/news/markirovka/markirovka-s-1-dekabrya-2026-goda-chto-dobavili-v-spisok-obyazatelnyh-tovarov/\">Контур</a>, <a href=\"https://club.klerk.ru/t/markirovka-s-1-dekabrya-2026-klyuchevye-izmeneniya/1264841\">Клерк</a>);\n• корма для животных — в УПД нужен код каждой упаковки или код агрегата, но только для кормов, произведённых с 1 декабря (<a href=\"https://club.klerk.ru/t/markirovka-s-1-dekabrya-2026-klyuchevye-izmeneniya/1264841\">Клерк</a>, <a href=\"https://saby.ru/articles/marking/izmeneniya_markirovka_dekabr_2026\">Saby</a>);\n• радиоэлектроника — немаркированные остатки продавать нельзя, отгрузки только через ЭДО с кодами, сканирование на кассе — с 1 марта 2027 года (<a href=\"https://club.klerk.ru/t/markirovka-s-1-dekabrya-2026-klyuchevye-izmeneniya/1264841\">Клерк</a>, <a href=\"https://www.iservice.ru/news/234-vazhnye-izmenenija-v-markirovke-chto-uchest-s-1-dekabrja-2026-goda.html\">iService</a>).\n\n<b>Где будет узкое место</b>\nНе на кассе, а на приёмке. Корма какое-то время пойдут двумя потоками: старые партии по старым правилам, новые — с кодами в документе. Если поставщик не агрегирует коробки и паллеты, приёмщику придётся сканировать каждую упаковку.\n\n<b>Что сделать</b>\n1️⃣ Спросить у поставщиков кормов, будут ли они передавать коды агрегатов, а не только упаковок.\n2️⃣ Развести на приёмке партии до и после 1 декабря, чтобы не путать документы.\n\nДанные: Контур, Клерк, Saby, iService.\n\n#НППЦП #склад #закупки",
+      "max_skip": true
+    }
+  ],
+  "due": "2026-11-30T08:23:00+03:00",
+  "sent_at": "2026-11-30T08:23:38.065663+03:00",
+  "late_min": 1,
+  "results": [
+    {
+      "action": "photo",
+      "ok": true,
+      "message_id": 360,
+      "description": null
+    },
+    {
+      "action": "send",
+      "ok": true,
+      "message_id": 361,
+      "description": null
+    }
+  ]
+}
