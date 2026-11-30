@@ -1,0 +1,19 @@
+{
+  "id": "ucp-2026-11-30-1234-ai-easy-05-bot-pomoshnik",
+  "channel": "НППЦП",
+  "tg_chat_id": "@nscspr",
+  "tg_link": "https://t.me/nscspr/367",
+  "max_chat_id": "-80763895561532",
+  "file": "scheduled-ucp-done/2026-11-30-1234-ai-easy-05-bot-pomoshnik.json",
+  "max_mid": "mid.ffffb68bb0b1c2c401a22bd05d587955",
+  "max_url": null,
+  "parts": [
+    {
+      "max_mid": "mid.ffffb68bb0b1c2c401a22bd05d587955",
+      "max_url": null,
+      "attempts": 1
+    }
+  ],
+  "published_at": "2026-11-30T09:36:38.543585+00:00",
+  "published_by": "max-publisher (Россия)"
+}
