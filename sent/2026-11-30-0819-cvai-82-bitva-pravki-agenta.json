@@ -1,0 +1,13 @@
+{
+  "id": "2026-11-30-0819-cvai-82-bitva-pravki-agenta",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 265,
+  "text_message_id": 266,
+  "link": "https://t.me/chelovek_vs_ai/266",
+  "file": "2026-11-30-0819-cvai-82-bitva-pravki-agenta.json",
+  "due_at": "2026-11-30T05:19:00.000Z",
+  "published_at": "2026-11-30T05:20:14.377Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
