@@ -1,0 +1,32 @@
+{
+  "steps": [
+    {
+      "action": "photo",
+      "image": "commands-ucp-media/img-oos01.jpg",
+      "text_html": "",
+      "max_text_html": "<b>Товар в подсобке, полка пустая: 4 места, где он застревает</b>\n\nВ рознице в каждый момент нет на полке около 8% ассортимента — это классическая оценка исследования Gruen, Corsten и Bharadwaj (<a href=\"https://mertech.ru/blog/avtomatizatsija/pustye-polki-v-magazine/\">Mertech</a>, <a href=\"https://topmission.ru/reports/stati/dannye-osa\">TopMission</a>). Причём около трёх четвертей случаев возникает уже в магазине, а не у поставщика или в РЦ (<a href=\"https://planohero.com/ru/blog/best-in-store-shelf-availability-tools-with-free-trials/\">Planohero</a>, <a href=\"https://plan-o-gram.ru/kak-sovmeshhyonnyij-merch-spasaet-osa\">Plan-o-gram</a>).\n\n<b>Где рвётся цепочка</b>\n1️⃣ Заказ. Автозаказ видит остаток в системе, а не на полке. «Фантомный» остаток — и товар не дозаказывают.\n2️⃣ Приёмка. Машина пришла, но поставку не оприходовали вовремя — для системы товара ещё нет.\n3️⃣ Подсобка. Товар принят, но выкладку не успели сделать.\n4️⃣ Планограмма. Места на полке меньше, чем продаётся между поставками.\n\n<b>Что сделать</b>\n1️⃣ Поставщику: сравнить отгрузки в сеть с продажами по магазинам. Где отгрузки есть, а продаж нет — товар застрял до полки.\n2️⃣ Магазину: раз в неделю проверять 20 позиций с остатком в системе и пустой полкой. Записывать, на каком из четырёх шагов застряло.\n\nГде у вас застревает чаще: 1, 2, 3 или 4? Ответьте цифрой.\n\nДанные: Gruen, Corsten, Bharadwaj (2002) по Mertech и TopMission; Planohero, Plan-o-gram.\n\n#НППЦП #склад #цепипоставок"
+    },
+    {
+      "action": "send",
+      "text_html": "<b>Товар в подсобке, полка пустая: 4 места, где он застревает</b>\n\nВ рознице в каждый момент нет на полке около 8% ассортимента — это классическая оценка исследования Gruen, Corsten и Bharadwaj (<a href=\"https://mertech.ru/blog/avtomatizatsija/pustye-polki-v-magazine/\">Mertech</a>, <a href=\"https://topmission.ru/reports/stati/dannye-osa\">TopMission</a>). Причём около трёх четвертей случаев возникает уже в магазине, а не у поставщика или в РЦ (<a href=\"https://planohero.com/ru/blog/best-in-store-shelf-availability-tools-with-free-trials/\">Planohero</a>, <a href=\"https://plan-o-gram.ru/kak-sovmeshhyonnyij-merch-spasaet-osa\">Plan-o-gram</a>).\n\n<b>Где рвётся цепочка</b>\n1️⃣ Заказ. Автозаказ видит остаток в системе, а не на полке. «Фантомный» остаток — и товар не дозаказывают.\n2️⃣ Приёмка. Машина пришла, но поставку не оприходовали вовремя — для системы товара ещё нет.\n3️⃣ Подсобка. Товар принят, но выкладку не успели сделать.\n4️⃣ Планограмма. Места на полке меньше, чем продаётся между поставками.\n\n<b>Что сделать</b>\n1️⃣ Поставщику: сравнить отгрузки в сеть с продажами по магазинам. Где отгрузки есть, а продаж нет — товар застрял до полки.\n2️⃣ Магазину: раз в неделю проверять 20 позиций с остатком в системе и пустой полкой. Записывать, на каком из четырёх шагов застряло.\n\nГде у вас застревает чаще: 1, 2, 3 или 4? Ответьте цифрой.\n\nДанные: Gruen, Corsten, Bharadwaj (2002) по Mertech и TopMission; Planohero, Plan-o-gram.\n\n#НППЦП #склад #цепипоставок",
+      "max_skip": true
+    }
+  ],
+  "due": "2026-12-01T10:28:00+03:00",
+  "sent_at": "2026-12-01T10:28:37.426334+03:00",
+  "late_min": 1,
+  "results": [
+    {
+      "action": "photo",
+      "ok": true,
+      "message_id": 371,
+      "description": null
+    },
+    {
+      "action": "send",
+      "ok": true,
+      "message_id": 372,
+      "description": null
+    }
+  ]
+}
