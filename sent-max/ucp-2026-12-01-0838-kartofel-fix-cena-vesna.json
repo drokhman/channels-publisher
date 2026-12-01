@@ -1,0 +1,19 @@
+{
+  "id": "ucp-2026-12-01-0838-kartofel-fix-cena-vesna",
+  "channel": "НППЦП",
+  "tg_chat_id": "@nscspr",
+  "tg_link": "https://t.me/nscspr/370",
+  "max_chat_id": "-80763895561532",
+  "file": "scheduled-ucp-done/2026-12-01-0838-kartofel-fix-cena-vesna.json",
+  "max_mid": "mid.ffffb68bb0b1c2c401a2301cc53b55fe",
+  "max_url": null,
+  "parts": [
+    {
+      "max_mid": "mid.ffffb68bb0b1c2c401a2301cc53b55fe",
+      "max_url": null,
+      "attempts": 1
+    }
+  ],
+  "published_at": "2026-12-01T05:38:34.934585+00:00",
+  "published_by": "max-publisher (Россия)"
+}
