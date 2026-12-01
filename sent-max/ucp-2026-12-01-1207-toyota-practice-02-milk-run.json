@@ -1,0 +1,19 @@
+{
+  "id": "ucp-2026-12-01-1207-toyota-practice-02-milk-run",
+  "channel": "НППЦП",
+  "tg_chat_id": "@nscspr",
+  "tg_link": "https://t.me/nscspr/376",
+  "max_chat_id": "-80763895561532",
+  "file": "scheduled-ucp-done/2026-12-01-1207-toyota-practice-02-milk-run.json",
+  "max_mid": "mid.ffffb68bb0b1c2c401a230de0578474a",
+  "max_url": null,
+  "parts": [
+    {
+      "max_mid": "mid.ffffb68bb0b1c2c401a230de0578474a",
+      "max_url": null,
+      "attempts": 1
+    }
+  ],
+  "published_at": "2026-12-01T09:09:39.740584+00:00",
+  "published_by": "max-publisher (Россия)"
+}
