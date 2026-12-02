@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-02-0812-cvai-86-sud-agent-pokupka",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 269,
+  "text_message_id": 270,
+  "link": "https://t.me/chelovek_vs_ai/270",
+  "file": "2026-12-02-0812-cvai-86-sud-agent-pokupka.json",
+  "due_at": "2026-12-02T05:12:00.000Z",
+  "published_at": "2026-12-02T05:12:14.354Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
