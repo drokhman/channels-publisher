@@ -1,0 +1,74 @@
+{
+  "method": "sendPoll",
+  "payload": {
+    "chat_id": "@chelovek_vs_ai",
+    "question": "Кто у вас подтверждает заказы и покупки, которые делает ИИ?",
+    "options": [
+      {
+        "text": "Каждый заказ подтверждает человек"
+      },
+      {
+        "text": "Человек подтверждает только крупные и у новых поставщиков"
+      },
+      {
+        "text": "ИИ заказывает сам в пределах лимита"
+      },
+      {
+        "text": "ИИ у нас пока ничего не заказывает"
+      }
+    ],
+    "is_anonymous": true
+  },
+  "result": {
+    "ok": true,
+    "result": {
+      "message_id": 271,
+      "sender_chat": {
+        "id": -1003998806121,
+        "title": "Человек vs ИИ",
+        "username": "chelovek_vs_ai",
+        "type": "channel"
+      },
+      "chat": {
+        "id": -1003998806121,
+        "title": "Человек vs ИИ",
+        "username": "chelovek_vs_ai",
+        "type": "channel"
+      },
+      "date": 1796202878,
+      "poll": {
+        "id": "5224309514894841824",
+        "question": "Кто у вас подтверждает заказы и покупки, которые делает ИИ?",
+        "options": [
+          {
+            "persistent_id": "0",
+            "text": "Каждый заказ подтверждает человек",
+            "voter_count": 0
+          },
+          {
+            "persistent_id": "1",
+            "text": "Человек подтверждает только крупные и у новых поставщиков",
+            "voter_count": 0
+          },
+          {
+            "persistent_id": "2",
+            "text": "ИИ заказывает сам в пределах лимита",
+            "voter_count": 0
+          },
+          {
+            "persistent_id": "3",
+            "text": "ИИ у нас пока ничего не заказывает",
+            "voter_count": 0
+          }
+        ],
+        "total_voter_count": 0,
+        "is_closed": false,
+        "is_anonymous": true,
+        "allows_multiple_answers": false,
+        "allows_revoting": true,
+        "members_only": false,
+        "type": "regular"
+      }
+    }
+  }
+}
