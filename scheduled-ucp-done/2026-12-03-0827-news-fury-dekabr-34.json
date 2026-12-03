@@ -1,0 +1,32 @@
+{
+  "steps": [
+    {
+      "action": "photo",
+      "image": "commands-ucp-media/img-news03.jpg",
+      "text_html": "",
+      "max_text_html": "<b>Сети заказали фуры в 3,4 раза чаще: декабрь бронируют уже сейчас</b>\n\nПо данным сервиса Pooling, в октябре заявки торговых сетей на перевозки полными машинами выросли в 3,4 раза год к году. Подорожание зафиксировано на 93% маршрутов для тентов и на 90% — для рефрижераторов (<a href=\"https://pooling.me/news/tpost/xfm0xlzeo1-chto-budet-so-stavkami-na-gruzoperevozki\">Pooling</a>, <a href=\"https://callplex.ru/news/ftl-perevozki-rost-tarify-dekabr-2026\">CallPlex</a>).\n\nATI.SU прогнозирует к 31 декабря рост ставок на закрытый кузов примерно на 10%, на рефрижераторы — примерно на 13%. Причина — предновогодние отгрузки сетей и нехватка машин: с апреля по октябрь заявок на рефперевозки стало больше на 29%, а машин — меньше на 4% (<a href=\"https://zen.ati.su/article/2026/11/23/prognozy-ob-uhode-ip-zvuchat-davno-no-malyj-biznes-prodolzhaet-rabotat-855040/\">ATI.SU</a>, <a href=\"https://adamos.ru/tarify-na-avtoperevozki-v-rossii-stabilizirovalis-pered-dekabrskim-pikom-sprosa/\">Adamos</a>).\n\n<b>Что это значит</b>\nКто не зафиксировал транспорт на декабрь, выйдет на рынок в пик — когда свободной машины на его направлении может не быть ни по какой ставке.\n\n<b>Что сделать</b>\n1️⃣ Выписать отгрузки до 31 декабря, на которые машина ещё не подтверждена.\n2️⃣ По каждой договориться с перевозчиком о фиксированной ставке сейчас, а не в день отгрузки.\n3️⃣ Что можно отгрузить раньше — отгрузить раньше: свободных машин под срочные заявки с каждой неделей меньше.\n\nДанные: Pooling, CallPlex, ATI.SU, Adamos.\n\n#НППЦП #транспорт #логистика"
+    },
+    {
+      "action": "send",
+      "text_html": "<b>Сети заказали фуры в 3,4 раза чаще: декабрь бронируют уже сейчас</b>\n\nПо данным сервиса Pooling, в октябре заявки торговых сетей на перевозки полными машинами выросли в 3,4 раза год к году. Подорожание зафиксировано на 93% маршрутов для тентов и на 90% — для рефрижераторов (<a href=\"https://pooling.me/news/tpost/xfm0xlzeo1-chto-budet-so-stavkami-na-gruzoperevozki\">Pooling</a>, <a href=\"https://callplex.ru/news/ftl-perevozki-rost-tarify-dekabr-2026\">CallPlex</a>).\n\nATI.SU прогнозирует к 31 декабря рост ставок на закрытый кузов примерно на 10%, на рефрижераторы — примерно на 13%. Причина — предновогодние отгрузки сетей и нехватка машин: с апреля по октябрь заявок на рефперевозки стало больше на 29%, а машин — меньше на 4% (<a href=\"https://zen.ati.su/article/2026/11/23/prognozy-ob-uhode-ip-zvuchat-davno-no-malyj-biznes-prodolzhaet-rabotat-855040/\">ATI.SU</a>, <a href=\"https://adamos.ru/tarify-na-avtoperevozki-v-rossii-stabilizirovalis-pered-dekabrskim-pikom-sprosa/\">Adamos</a>).\n\n<b>Что это значит</b>\nКто не зафиксировал транспорт на декабрь, выйдет на рынок в пик — когда свободной машины на его направлении может не быть ни по какой ставке.\n\n<b>Что сделать</b>\n1️⃣ Выписать отгрузки до 31 декабря, на которые машина ещё не подтверждена.\n2️⃣ По каждой договориться с перевозчиком о фиксированной ставке сейчас, а не в день отгрузки.\n3️⃣ Что можно отгрузить раньше — отгрузить раньше: свободных машин под срочные заявки с каждой неделей меньше.\n\nДанные: Pooling, CallPlex, ATI.SU, Adamos.\n\n#НППЦП #транспорт #логистика",
+      "max_skip": true
+    }
+  ],
+  "due": "2026-12-03T08:27:00+03:00",
+  "sent_at": "2026-12-03T08:27:41.154955+03:00",
+  "late_min": 1,
+  "results": [
+    {
+      "action": "photo",
+      "ok": true,
+      "message_id": 392,
+      "description": null
+    },
+    {
+      "action": "send",
+      "ok": true,
+      "message_id": 393,
+      "description": null
+    }
+  ]
+}
