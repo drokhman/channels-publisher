@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-03-0841-cvai-87-bitva-zapchast",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 272,
+  "text_message_id": 273,
+  "link": "https://t.me/chelovek_vs_ai/273",
+  "file": "2026-12-03-0841-cvai-87-bitva-zapchast.json",
+  "due_at": "2026-12-03T05:41:00.000Z",
+  "published_at": "2026-12-03T05:42:14.362Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
