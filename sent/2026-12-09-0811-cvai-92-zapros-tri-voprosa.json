@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-09-0811-cvai-92-zapros-tri-voprosa",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 285,
+  "text_message_id": 286,
+  "link": "https://t.me/chelovek_vs_ai/286",
+  "file": "2026-12-09-0811-cvai-92-zapros-tri-voprosa.json",
+  "due_at": "2026-12-09T05:11:00.000Z",
+  "published_at": "2026-12-09T05:12:14.619Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
