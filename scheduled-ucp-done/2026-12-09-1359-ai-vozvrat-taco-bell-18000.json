@@ -1,0 +1,32 @@
+{
+  "steps": [
+    {
+      "action": "photo",
+      "image": "commands-ucp-media/img-taco-bell.jpg",
+      "text_html": "",
+      "max_text_html": "<b>18 000 стаканов воды: ИИ в Taco Bell принял заказ, человек его остановил</b>\n\nСеть фастфуда Taco Bell с 2023 года поставила голосовой ИИ на приём заказов в более чем 500 ресторанах с окном для автомобилистов. ИИ принял больше 2 млн заказов (<a href=\"https://www.theverge.com/news/767421/taco-bell-ai-drive-thru-trolls-glitches\">The Verge</a>, <a href=\"https://www.cnet.com/tech/services-and-software/after-2-million-ai-orders-taco-bell-admits-humans-still-belong-in-the-drive-thru/\">CNET</a>).\n\nНо в соцсетях разошлись ролики: покупатель заказал 18 000 стаканов воды, и система заказ приняла — вмешался сотрудник. Другого клиента ИИ раз за разом спрашивал, какой напиток добавить (<a href=\"https://www.bbc.com/news/articles/ckgyk2p55g8o\">BBC</a>, <a href=\"https://www.cnet.com/tech/services-and-software/after-2-million-ai-orders-taco-bell-admits-humans-still-belong-in-the-drive-thru/\">CNET</a>).\n\nПоэтому сеть пересматривает, где ставить ИИ. Директор по цифровым технологиям Дэйн Мэтьюз: в часы пик, при длинной очереди, человек справляется лучше. Сотрудников будут учить, когда работает ИИ, а когда за ним надо следить и вмешиваться (<a href=\"https://www.bbc.com/news/articles/ckgyk2p55g8o\">BBC</a>, <a href=\"https://www.theverge.com/news/767421/taco-bell-ai-drive-thru-trolls-glitches\">The Verge</a>).\n\n<b>Где это у нас</b>\nПример модельный. Автозаказ присылает в магазин заказ в 100 раз больше обычного: ошибка в остатке или в кратности. Система его примет, остановит только человек.\n\n<b>Что сделать</b>\n1️⃣ Поставить в автозаказе порог: заказ выше обычного в N раз — на проверку человеку.\n2️⃣ Оставить опытного сотрудника на исключения и пики, а не сокращать.\n\nИИ снимает рутину, а не людей.\n\nКакой самый странный заказ проходил у вас через систему?\n\nДанные: BBC, The Verge, CNET по The Wall Street Journal.\n\n#НППЦП #цифровизация #планирование"
+    },
+    {
+      "action": "send",
+      "text_html": "<b>18 000 стаканов воды: ИИ в Taco Bell принял заказ, человек его остановил</b>\n\nСеть фастфуда Taco Bell с 2023 года поставила голосовой ИИ на приём заказов в более чем 500 ресторанах с окном для автомобилистов. ИИ принял больше 2 млн заказов (<a href=\"https://www.theverge.com/news/767421/taco-bell-ai-drive-thru-trolls-glitches\">The Verge</a>, <a href=\"https://www.cnet.com/tech/services-and-software/after-2-million-ai-orders-taco-bell-admits-humans-still-belong-in-the-drive-thru/\">CNET</a>).\n\nНо в соцсетях разошлись ролики: покупатель заказал 18 000 стаканов воды, и система заказ приняла — вмешался сотрудник. Другого клиента ИИ раз за разом спрашивал, какой напиток добавить (<a href=\"https://www.bbc.com/news/articles/ckgyk2p55g8o\">BBC</a>, <a href=\"https://www.cnet.com/tech/services-and-software/after-2-million-ai-orders-taco-bell-admits-humans-still-belong-in-the-drive-thru/\">CNET</a>).\n\nПоэтому сеть пересматривает, где ставить ИИ. Директор по цифровым технологиям Дэйн Мэтьюз: в часы пик, при длинной очереди, человек справляется лучше. Сотрудников будут учить, когда работает ИИ, а когда за ним надо следить и вмешиваться (<a href=\"https://www.bbc.com/news/articles/ckgyk2p55g8o\">BBC</a>, <a href=\"https://www.theverge.com/news/767421/taco-bell-ai-drive-thru-trolls-glitches\">The Verge</a>).\n\n<b>Где это у нас</b>\nПример модельный. Автозаказ присылает в магазин заказ в 100 раз больше обычного: ошибка в остатке или в кратности. Система его примет, остановит только человек.\n\n<b>Что сделать</b>\n1️⃣ Поставить в автозаказе порог: заказ выше обычного в N раз — на проверку человеку.\n2️⃣ Оставить опытного сотрудника на исключения и пики, а не сокращать.\n\nИИ снимает рутину, а не людей.\n\nКакой самый странный заказ проходил у вас через систему?\n\nДанные: BBC, The Verge, CNET по The Wall Street Journal.\n\n#НППЦП #цифровизация #планирование",
+      "max_skip": true
+    }
+  ],
+  "due": "2026-12-09T13:59:00+03:00",
+  "sent_at": "2026-12-10T03:21:48.356092+03:00",
+  "late_min": 803,
+  "results": [
+    {
+      "action": "photo",
+      "ok": true,
+      "message_id": 460,
+      "description": null
+    },
+    {
+      "action": "send",
+      "ok": true,
+      "message_id": 461,
+      "description": null
+    }
+  ]
+}
