@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-12-0814-cvai-95-innov-kroger-ocado",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 291,
+  "text_message_id": 292,
+  "link": "https://t.me/chelovek_vs_ai/292",
+  "file": "2026-12-12-0814-cvai-95-innov-kroger-ocado.json",
+  "due_at": "2026-12-12T05:14:00.000Z",
+  "published_at": "2026-12-12T05:14:14.605Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
