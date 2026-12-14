@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-14-0819-cvai-97-bitva-planirovshchik-reisov",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 297,
+  "text_message_id": 298,
+  "link": "https://t.me/chelovek_vs_ai/298",
+  "file": "2026-12-14-0819-cvai-97-bitva-planirovshchik-reisov.json",
+  "due_at": "2026-12-14T05:19:00.000Z",
+  "published_at": "2026-12-14T05:20:16.546Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
