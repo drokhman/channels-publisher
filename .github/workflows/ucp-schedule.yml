@@ -2,11 +2,11 @@ name: УЦП расписание
 # Публикует посты @nscspr из scheduled-ucp/ в их время. Строки cron пишет bot/ucp_cron.py — руками не править.
 on:
   schedule:
-    - cron: '50 5 9 12 *'   # 2026-12-09-0850-news-pravila-perevozok-18-dekabrya.json · пост
-    - cron: '6 7 9 12 *'   # 2026-12-09-1006-theory-games-06-battle-of-sexes.json · пост
-    - cron: '35 8 9 12 *'   # 2026-12-09-1135-retail-innov-kroger-ocado.json · пост
-    - cron: '40 9 9 12 *'   # 2026-12-09-1240-ai-easy-14-vneshnie-riski.json · пост
-    - cron: '59 10 9 12 *'   # 2026-12-09-1359-ai-vozvrat-taco-bell-18000.json · пост
+    - cron: '33 5 17 12 *'   # 2026-12-17-0833-news-stm-limit-20.json · пост
+    - cron: '49 6 17 12 *'   # 2026-12-17-0949-bp-effektivnost-cikla-zayavki.json · пост
+    - cron: '55 7 17 12 *'   # 2026-12-17-1055-wisdom-yaroh-rampa-do-tarifa.json · пост
+    - cron: '25 9 17 12 *'   # 2026-12-17-1225-toyota-practice-05-postavshik-partner.json · пост
+    - cron: '45 10 17 12 *'   # 2026-12-17-1345-ai-easy-15-diagnostika-otchety.json · пост
   workflow_dispatch:
 permissions:
   contents: write
