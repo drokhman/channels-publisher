@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-17-0832-cvai-100-bitva-sklad-bez-podpisi",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 304,
+  "text_message_id": 305,
+  "link": "https://t.me/chelovek_vs_ai/305",
+  "file": "2026-12-17-0832-cvai-100-bitva-sklad-bez-podpisi.json",
+  "due_at": "2026-12-17T05:32:00.000Z",
+  "published_at": "2026-12-17T05:32:14.880Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
