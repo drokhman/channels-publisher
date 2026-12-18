@@ -24,5 +24,28 @@
       "anonymous": true,
       "multiple": false
     }
+  ],
+  "due": "2026-12-18T10:49:00+03:00",
+  "sent_at": "2026-12-18T10:49:29.740008+03:00",
+  "late_min": 0,
+  "results": [
+    {
+      "action": "photo",
+      "ok": true,
+      "message_id": 477,
+      "description": null
+    },
+    {
+      "action": "send",
+      "ok": true,
+      "message_id": 478,
+      "description": null
+    },
+    {
+      "action": "poll",
+      "ok": true,
+      "message_id": 479,
+      "description": null
+    }
   ]
 }
