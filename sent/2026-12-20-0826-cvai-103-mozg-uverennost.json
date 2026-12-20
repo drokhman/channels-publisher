@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-20-0826-cvai-103-mozg-uverennost",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 310,
+  "text_message_id": 311,
+  "link": "https://t.me/chelovek_vs_ai/311",
+  "file": "2026-12-20-0826-cvai-103-mozg-uverennost.json",
+  "due_at": "2026-12-20T05:26:00.000Z",
+  "published_at": "2026-12-20T05:26:14.348Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
