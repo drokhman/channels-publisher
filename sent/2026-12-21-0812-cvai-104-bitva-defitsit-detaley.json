@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-21-0812-cvai-104-bitva-defitsit-detaley",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 314,
+  "text_message_id": 315,
+  "link": "https://t.me/chelovek_vs_ai/315",
+  "file": "2026-12-21-0812-cvai-104-bitva-defitsit-detaley.json",
+  "due_at": "2026-12-21T05:12:00.000Z",
+  "published_at": "2026-12-21T05:12:14.574Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
