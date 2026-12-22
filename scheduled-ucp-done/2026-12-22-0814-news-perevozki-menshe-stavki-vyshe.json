@@ -11,5 +11,22 @@
       "text_html": "<b>Перевозок меньше, а ставки выше: рынок дорожает на издержках</b>\n\nТарифы на автоперевозки в 2026 году выросли в среднем на 16–20%, по оценке ПЭК, а индекс ставок ATI.SU к декабрю прибавил 33,3% (<a href=\"https://www.forbes.ru/biznes/574758-v-zerkale-zadnego-vida-pocemu-avtoperevozki-v-rossii-sokrasautsa\">Forbes</a>, <a href=\"https://logistics.ru/upravlenie-logistikoy-i-kompaniey-upravlenie-logisticheskimi-riskami-transportirovka/rynok\">Logistics.ru</a>). Рост идёт не от спроса: перевозчики называют главными причинами рост расходов и сокращение числа машин (<a href=\"https://www.forbes.ru/biznes/574758-v-zerkale-zadnego-vida-pocemu-avtoperevozki-v-rossii-sokrasautsa\">Forbes</a>).\n\nИз Турции ставки с конца ноября выросли на 40–45%: годовую квоту разрешений исчерпали досрочно (<a href=\"https://www.forbes.ru/biznes/574758-v-zerkale-zadnego-vida-pocemu-avtoperevozki-v-rossii-sokrasautsa\">Forbes</a>, <a href=\"https://astrahelper.ru/journal/krizis-avtoperevozok-turtsiya-rf-dozvoly-fraht-2027\">Astrahelper</a>).\n\nНо декабрь — не последний повод. 1 марта 2027 года заканчивается период без штрафов за бумажный документ вместо ЭПД и начинает работать реестр перевозчиков на «ГосЛоге». Без записи в реестре перевозчик не вправе оказывать услуги перевозки (<a href=\"https://www.diadoc.ru/articles/90684-izmeneniya_zhdut_logistiku\">Диадок</a>, <a href=\"http://neosystems.ru/info/articles/epd/plany-na-2027-god-otmena-poslableniy-okonchanie-adaptatsionnogo-perioda-i-zapusk-reestra-gruzoperevo/\">Неосистемы</a>).\n\n<b>Почему это вопрос закупщика транспорта</b>\nБюджет 2027 года, посчитанный от ставок осени, не учитывает весенний риск: если часть перевозчиков не войдёт в реестр, машин на рынке станет ещё меньше.\n\n<b>Что сделать</b>\n1️⃣ Запросить у каждого перевозчика письменное подтверждение, что он войдёт в реестр «ГосЛога» в срок.\n2️⃣ Проверить, что все рейсы оформлены ЭПД: после 1 марта бумажная накладная не спасёт от штрафа на дороге.\n3️⃣ Заложить в бюджет два сценария ставок: текущий уровень и весенний рост после 1 марта.\n4️⃣ По импорту из Турции пересчитать себестоимость январских поставок по новым ставкам.\n\nДанные: ПЭК и ATI.SU через Forbes и Logistics.ru; «Траско» через Forbes и Astrahelper; Диадок; Неосистемы.\n\n#НППЦП #транспорт #логистика",
       "max_skip": true
     }
+  ],
+  "due": "2026-12-22T08:14:00+03:00",
+  "sent_at": "2026-12-22T08:14:37.491996+03:00",
+  "late_min": 1,
+  "results": [
+    {
+      "action": "photo",
+      "ok": true,
+      "message_id": 515,
+      "description": null
+    },
+    {
+      "action": "send",
+      "ok": true,
+      "message_id": 516,
+      "description": null
+    }
   ]
 }
