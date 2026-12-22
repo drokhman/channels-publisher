@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-22-0837-cvai-105-stroyu-chek-list",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 316,
+  "text_message_id": 317,
+  "link": "https://t.me/chelovek_vs_ai/317",
+  "file": "2026-12-22-0837-cvai-105-stroyu-chek-list.json",
+  "due_at": "2026-12-22T05:37:00.000Z",
+  "published_at": "2026-12-22T05:38:14.130Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
