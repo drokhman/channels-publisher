@@ -11,5 +11,22 @@
       "text_html": "<b>Новичок на складе не ошибается, если склад ему подсказывает</b>\n\nЦепь поставок по Toyota, практика, №6. Практикум.\n\nЛюдей на склад найти стало проще. В Москве в марте 2026 года на вакансию кладовщика приходилось 8,8 резюме, по данным hh.ru (<a href=\"https://logirus.ru/news/warehouses/sklady_podmoskovya_skupayut_operatorov_uchetnykh_sistem_a_ne_spiny.html\">Logirus</a>, <a href=\"http://www.realto.ru/journal/articles/sovremennye-sklady-menyayut-spros-na-personal-rynku-vse-menshe-nuzhny-prosto-rabochie-ruki/\">Realto</a>). Дефицит складского персонала заметно снизился, следует из исследования IBC Real Estate и ОЭЗ «Максимиха» (<a href=\"https://www.retail.ru/news/kadrovaya-napryazhennost-na-skladskom-rynke-snizhaetsya-issledovanie-14-sentyabrya-2026-282080/\">Retail.ru</a>, <a href=\"https://logirus.ru/news/warehouses/krizis_kadrov_na_skladakh_zakonchilsya_ego_zamenil_krizis_sprosa.html\">Logirus</a>).\n\nНо требования выросли. В 2026 году в топ требований складских вакансий вышли ответственность, точность, внимательность и готовность к обучению (<a href=\"https://logirus.ru/news/warehouses/sklady_podmoskovya_skupayut_operatorov_uchetnykh_sistem_a_ne_spiny.html\">Logirus</a>, <a href=\"http://www.realto.ru/journal/articles/sovremennye-sklady-menyayut-spros-na-personal-rynku-vse-menshe-nuzhny-prosto-rabochie-ruki/\">Realto</a>). Поэтому вопрос уже не «где взять человека», а «как новичку с первой смены работать без ошибок».\n\n<b>Что делает Toyota</b>\nСедьмой принцип Toyota Way — визуальный контроль, чтобы ни одна проблема не была скрыта. Визуальный контроль с одного взгляда показывает, как должна идти работа и есть ли отклонение от стандарта (<a href=\"https://www.mildenhall.af.mil/News/Article-Display/Article/273386/afso21-reading-list-the-toyota-way/\">обзор книги Лайкера</a>, <a href=\"https://www.actioglobal.com/en/principle-7-toyota-way/\">ActioGlobal</a>). Лайкер советует ставить простые сигналы прямо на рабочем месте и не уводить внимание работника в экран (<a href=\"https://www.oreilly.com/library/view/the-toyota-way/9780071392310/chapter13.html\">Liker, The Toyota Way</a>, <a href=\"https://www.actioglobal.com/en/principle-7-toyota-way/\">ActioGlobal</a>).\n\n<b>Как перенести на склад РЦ</b>\nПример модельный. Новый комплектовщик ищет ячейку по номеру и путает соседние. Но если место паллеты размечено на полу, у каждой зоны свой цвет, а пустое место видно издалека, ошибка заметна без проверки.\n\n1️⃣ Разметить на полу места паллет в зонах приёмки и отгрузки: пустой контур — сигнал, что чего-то не хватает.\n2️⃣ Дать цвет каждой зоне: приёмка, хранение, отгрузка, возвраты, брак.\n3️⃣ Повесить у ворот фото правильно собранной паллеты вместо текста инструкции.\n4️⃣ Сравнить ошибки комплектации новичков за первые две недели до и после разметки.\n\nГде в процессе рождаются ошибки и кто за что отвечает, удобно разобрать в «<a href=\"https://npscs.ru/#bpd/howto\">Дизайне БП</a>».\n\nДанные: hh.ru через Logirus и Realto; IBC Real Estate и ОЭЗ «Максимиха» через Retail.ru и Logirus; J. Liker, The Toyota Way, принцип 7.\n\n#НППЦП #склад #цепипоставок",
       "max_skip": true
     }
+  ],
+  "due": "2026-12-22T10:31:00+03:00",
+  "sent_at": "2026-12-22T10:31:34.805739+03:00",
+  "late_min": 0,
+  "results": [
+    {
+      "action": "photo",
+      "ok": true,
+      "message_id": 519,
+      "description": null
+    },
+    {
+      "action": "send",
+      "ok": true,
+      "message_id": 520,
+      "description": null
+    }
   ]
 }
