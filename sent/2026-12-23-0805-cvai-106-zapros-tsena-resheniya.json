@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-23-0805-cvai-106-zapros-tsena-resheniya",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 318,
+  "text_message_id": 319,
+  "link": "https://t.me/chelovek_vs_ai/319",
+  "file": "2026-12-23-0805-cvai-106-zapros-tsena-resheniya.json",
+  "due_at": "2026-12-23T05:05:00.000Z",
+  "published_at": "2026-12-23T05:06:14.347Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
