@@ -10,7 +10,7 @@ USED = ROOT / "scheduled-ucp" / "used-times.txt"
 day = sys.argv[1]
 n = int(sys.argv[2]) if len(sys.argv) > 2 else random.choice([5, 6])
 used = set(USED.read_text().split()) if USED.exists() else set()
-for _ in range(5000):
+for _ in range(400000):
     lo = int(sys.argv[3][:2]) * 60 + int(sys.argv[3][2:]) if len(sys.argv) > 3 else 8 * 60
     t = random.randint(lo, lo + 60)
     ts = [t]
