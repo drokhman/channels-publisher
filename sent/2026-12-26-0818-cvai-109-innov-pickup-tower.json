@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-26-0818-cvai-109-innov-pickup-tower",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 325,
+  "text_message_id": 326,
+  "link": "https://t.me/chelovek_vs_ai/326",
+  "file": "2026-12-26-0818-cvai-109-innov-pickup-tower.json",
+  "due_at": "2026-12-26T05:18:00.000Z",
+  "published_at": "2026-12-26T05:18:14.360Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
