@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-27-1521-cvai-top10-w52",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 329,
+  "text_message_id": 330,
+  "link": "https://t.me/chelovek_vs_ai/330",
+  "file": "2026-12-27-1521-cvai-top10-w52.json",
+  "due_at": "2026-12-27T12:21:00.000Z",
+  "published_at": "2026-12-27T12:22:14.422Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
