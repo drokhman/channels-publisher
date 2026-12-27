@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-27-0833-cvai-110-mozg-trenie",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 327,
+  "text_message_id": 328,
+  "link": "https://t.me/chelovek_vs_ai/328",
+  "file": "2026-12-27-0833-cvai-110-mozg-trenie.json",
+  "due_at": "2026-12-27T05:33:00.000Z",
+  "published_at": "2026-12-27T05:34:14.034Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
