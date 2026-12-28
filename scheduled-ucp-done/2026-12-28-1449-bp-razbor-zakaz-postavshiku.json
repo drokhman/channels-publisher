@@ -24,5 +24,28 @@
         "Посмотреть результаты"
       ]
     }
+  ],
+  "due": "2026-12-28T14:49:00+03:00",
+  "sent_at": "2026-12-28T14:54:39.102210+03:00",
+  "late_min": 6,
+  "results": [
+    {
+      "action": "photo",
+      "ok": true,
+      "message_id": 592,
+      "description": null
+    },
+    {
+      "action": "send",
+      "ok": true,
+      "message_id": 593,
+      "description": null
+    },
+    {
+      "action": "poll",
+      "ok": true,
+      "message_id": 594,
+      "description": null
+    }
   ]
 }
