@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-29-0841-cvai-112-stroyu-razbor-nedeli",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 333,
+  "text_message_id": 334,
+  "link": "https://t.me/chelovek_vs_ai/334",
+  "file": "2026-12-29-0841-cvai-112-stroyu-razbor-nedeli.json",
+  "due_at": "2026-12-29T05:41:00.000Z",
+  "published_at": "2026-12-29T05:42:14.259Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
