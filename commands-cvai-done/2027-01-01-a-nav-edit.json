@@ -1,0 +1,410 @@
+{
+  "method": "editMessageText",
+  "payload": {
+    "chat_id": "@chelovek_vs_ai",
+    "message_id": 259,
+    "text": "<b>Навигатор по каналу «Человек VS ИИ»</b>\n\nПосты по темам, новые сверху. Начните с любого, вся библиотека по кнопке ниже.\n\n<b>🏆 Лучшее за декабрь</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/307\">X5 дала инженерам ИИ. В разы быстрее стали около 10%</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/268\">Сто постов за шесть недель: почему один пост в день</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/309\">Магазин без касс от Amazon: восемь лет обещаний</a>\n\n<b>🧭 С чего начать</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/317\">Чек-лист на 64 пункта, и ни у одного нет хозяина</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/28\">Как я подключаю ИИ к своему каналу: n8n</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/22\">Я делаю «Рядом»: история одного проекта</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/2\">О канале: каждый пост как раунд человека и ИИ</a>\n\n<b>⚖️ Битва мозгов: отдал бы ИИ?</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/339\">Полтора часа на план ночной смены</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/332\">Счёт за рейс уходил клиенту через девять дней</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/322\">Претензия клиента за шесть часов вместо трёх дней</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/298\">Распределение рейсов: минус 20% холостого пробега</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/146\">Ставка на морскую перевозку за три минуты</a>\n\n<b>📋 Запросы для работы</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/336\">ИИ написал карточку товара. Отвечает продавец</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/319\">Дешёвый ИИ оказался дороже: настоящая цена задачи</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/302\">Агент ошибся, платите вы: найти такой пункт</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/286\">Три вопроса себе, прежде чем согласиться с ИИ</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/168\">Пусть ИИ сам найдёт слабые места в тексте</a>\n\n<b>🤖 Где ошибается ИИ и кто отвечает</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/305\">Агенты на складе двигают запасы без подписи</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/270\">ИИ-агент купил не то. Кто виноват</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/247\">Агент оплатил лишнее. Кто отвечает</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/241\">ИИ ошибался, а люди верили ему чаще</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/24\">ИИ ошибся. Кто виноват?</a>\n\n<b>🇷🇺 Россия</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/324\">«Как закрыть смену?» В «Магните» теперь спрашивают ИИ</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/307\">X5 дала инженерам ИИ</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/245\">Девять поставщиков и один прогноз: «Магнит»</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/190\">Светильник знал, где покупатель: кейс «Ленты»</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/164\">Юрист проверял 15 договоров в день</a>\n\n<b>🏪 Инновации в сетях</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/326\">Робот выдавал заказ за 45 секунд, выбрали парковку</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/309\">Магазин без касс от Amazon</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/292\">Роботизированные склады Kroger</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/277\">Умные тележки через пять лет</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/256\">Робот пять лет искал пустые полки в Walmart</a>\n\n<b>🛠 Что я строю</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/334\">Агент сам разобрал неделю канала</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/317\">Чек-лист на 64 пункта без хозяев</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/300\">Автопубликация молчала неделю: как ищу сбои</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/284\">Агент сам разобрал месяц канала</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/268\">Сто постов за шесть недель</a>\n\n<b>🧠 Мозг против ИИ</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/328\">ИИ, с которым работать тяжелее, учит писать лучше</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/311\">С ИИ решаем лучше, свои ошибки замечаем хуже</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/294\">ИИ показал ход мысли, и ему стали верить больше</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/279\">Куда уходит время, которое сэкономил ИИ</a>\n\n<b>👥 Люди и работа</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/251\">Волна увольнений из-за ИИ: миф или правда</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/213\">«Я стал нянькой агентов»</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/162\">Резюме читает ИИ, отвечает ИИ</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/157\">Сократили поддержку ради ИИ, теперь нанимают обратно</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/21\">ИИ ломает закон, на котором держались компании</a>\n\n<b>📰 Новости недели</b>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/330\">Топ-10: с 21 по 27 декабря</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/313\">Топ-10: с 14 по 20 декабря</a>\n▪️ <a href=\"https://t.me/chelovek_vs_ai/296\">Топ-10: с 7 по 13 декабря</a>\n\nНавигатор обновляю раз в месяц.\n❓ Какой темы здесь не хватает? Напишите одним словом в комментариях.",
+    "parse_mode": "HTML",
+    "disable_web_page_preview": true,
+    "reply_markup": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "📚 Библиотека: все посты по рубрикам",
+            "url": "https://t.me/+NX-joz_PlAFiNDli"
+          }
+        ]
+      ]
+    }
+  },
+  "result": {
+    "ok": true,
+    "result": {
+      "message_id": 259,
+      "sender_chat": {
+        "id": -1003998806121,
+        "title": "Человек vs ИИ",
+        "username": "chelovek_vs_ai",
+        "type": "channel"
+      },
+      "chat": {
+        "id": -1003998806121,
+        "title": "Человек vs ИИ",
+        "username": "chelovek_vs_ai",
+        "type": "channel"
+      },
+      "date": 1795853716,
+      "edit_date": 1798786966,
+      "text": "Навигатор по каналу «Человек VS ИИ»\n\nПосты по темам, новые сверху. Начните с любого, вся библиотека по кнопке ниже.\n\n🏆 Лучшее за декабрь\n▪️ X5 дала инженерам ИИ. В разы быстрее стали около 10%\n▪️ Сто постов за шесть недель: почему один пост в день\n▪️ Магазин без касс от Amazon: восемь лет обещаний\n\n🧭 С чего начать\n▪️ Чек-лист на 64 пункта, и ни у одного нет хозяина\n▪️ Как я подключаю ИИ к своему каналу: n8n\n▪️ Я делаю «Рядом»: история одного проекта\n▪️ О канале: каждый пост как раунд человека и ИИ\n\n⚖️ Битва мозгов: отдал бы ИИ?\n▪️ Полтора часа на план ночной смены\n▪️ Счёт за рейс уходил клиенту через девять дней\n▪️ Претензия клиента за шесть часов вместо трёх дней\n▪️ Распределение рейсов: минус 20% холостого пробега\n▪️ Ставка на морскую перевозку за три минуты\n\n📋 Запросы для работы\n▪️ ИИ написал карточку товара. Отвечает продавец\n▪️ Дешёвый ИИ оказался дороже: настоящая цена задачи\n▪️ Агент ошибся, платите вы: найти такой пункт\n▪️ Три вопроса себе, прежде чем согласиться с ИИ\n▪️ Пусть ИИ сам найдёт слабые места в тексте\n\n🤖 Где ошибается ИИ и кто отвечает\n▪️ Агенты на складе двигают запасы без подписи\n▪️ ИИ-агент купил не то. Кто виноват\n▪️ Агент оплатил лишнее. Кто отвечает\n▪️ ИИ ошибался, а люди верили ему чаще\n▪️ ИИ ошибся. Кто виноват?\n\n🇷🇺 Россия\n▪️ «Как закрыть смену?» В «Магните» теперь спрашивают ИИ\n▪️ X5 дала инженерам ИИ\n▪️ Девять поставщиков и один прогноз: «Магнит»\n▪️ Светильник знал, где покупатель: кейс «Ленты»\n▪️ Юрист проверял 15 договоров в день\n\n🏪 Инновации в сетях\n▪️ Робот выдавал заказ за 45 секунд, выбрали парковку\n▪️ Магазин без касс от Amazon\n▪️ Роботизированные склады Kroger\n▪️ Умные тележки через пять лет\n▪️ Робот пять лет искал пустые полки в Walmart\n\n🛠 Что я строю\n▪️ Агент сам разобрал неделю канала\n▪️ Чек-лист на 64 пункта без хозяев\n▪️ Автопубликация молчала неделю: как ищу сбои\n▪️ Агент сам разобрал месяц канала\n▪️ Сто постов за шесть недель\n\n🧠 Мозг против ИИ\n▪️ ИИ, с которым работать тяжелее, учит писать лучше\n▪️ С ИИ решаем лучше, свои ошибки замечаем хуже\n▪️ ИИ показал ход мысли, и ему стали верить больше\n▪️ Куда уходит время, которое сэкономил ИИ\n\n👥 Люди и работа\n▪️ Волна увольнений из-за ИИ: миф или правда\n▪️ «Я стал нянькой агентов»\n▪️ Резюме читает ИИ, отвечает ИИ\n▪️ Сократили поддержку ради ИИ, теперь нанимают обратно\n▪️ ИИ ломает закон, на котором держались компании\n\n📰 Новости недели\n▪️ Топ-10: с 21 по 27 декабря\n▪️ Топ-10: с 14 по 20 декабря\n▪️ Топ-10: с 7 по 13 декабря\n\nНавигатор обновляю раз в месяц.\n❓ Какой темы здесь не хватает? Напишите одним словом в комментариях.",
+      "entities": [
+        {
+          "offset": 0,
+          "length": 35,
+          "type": "bold"
+        },
+        {
+          "offset": 117,
+          "length": 20,
+          "type": "bold"
+        },
+        {
+          "offset": 141,
+          "length": 52,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/307"
+        },
+        {
+          "offset": 197,
+          "length": 51,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/268"
+        },
+        {
+          "offset": 252,
+          "length": 47,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/309"
+        },
+        {
+          "offset": 301,
+          "length": 16,
+          "type": "bold"
+        },
+        {
+          "offset": 321,
+          "length": 48,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/317"
+        },
+        {
+          "offset": 373,
+          "length": 39,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/28"
+        },
+        {
+          "offset": 416,
+          "length": 39,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/22"
+        },
+        {
+          "offset": 459,
+          "length": 45,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/2"
+        },
+        {
+          "offset": 506,
+          "length": 29,
+          "type": "bold"
+        },
+        {
+          "offset": 539,
+          "length": 33,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/339"
+        },
+        {
+          "offset": 576,
+          "length": 45,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/332"
+        },
+        {
+          "offset": 625,
+          "length": 49,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/322"
+        },
+        {
+          "offset": 678,
+          "length": 49,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/298"
+        },
+        {
+          "offset": 731,
+          "length": 41,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/146"
+        },
+        {
+          "offset": 774,
+          "length": 21,
+          "type": "bold"
+        },
+        {
+          "offset": 799,
+          "length": 45,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/336"
+        },
+        {
+          "offset": 848,
+          "length": 49,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/319"
+        },
+        {
+          "offset": 901,
+          "length": 43,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/302"
+        },
+        {
+          "offset": 948,
+          "length": 45,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/286"
+        },
+        {
+          "offset": 997,
+          "length": 41,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/168"
+        },
+        {
+          "offset": 1040,
+          "length": 34,
+          "type": "bold"
+        },
+        {
+          "offset": 1078,
+          "length": 43,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/305"
+        },
+        {
+          "offset": 1125,
+          "length": 33,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/270"
+        },
+        {
+          "offset": 1162,
+          "length": 34,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/247"
+        },
+        {
+          "offset": 1200,
+          "length": 35,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/241"
+        },
+        {
+          "offset": 1239,
+          "length": 23,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/24"
+        },
+        {
+          "offset": 1264,
+          "length": 11,
+          "type": "bold"
+        },
+        {
+          "offset": 1279,
+          "length": 53,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/324"
+        },
+        {
+          "offset": 1336,
+          "length": 20,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/307"
+        },
+        {
+          "offset": 1360,
+          "length": 43,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/245"
+        },
+        {
+          "offset": 1407,
+          "length": 45,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/190"
+        },
+        {
+          "offset": 1456,
+          "length": 34,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/164"
+        },
+        {
+          "offset": 1492,
+          "length": 20,
+          "type": "bold"
+        },
+        {
+          "offset": 1516,
+          "length": 50,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/326"
+        },
+        {
+          "offset": 1570,
+          "length": 26,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/309"
+        },
+        {
+          "offset": 1600,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/292"
+        },
+        {
+          "offset": 1634,
+          "length": 28,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/277"
+        },
+        {
+          "offset": 1666,
+          "length": 43,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/256"
+        },
+        {
+          "offset": 1711,
+          "length": 14,
+          "type": "bold"
+        },
+        {
+          "offset": 1729,
+          "length": 32,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/334"
+        },
+        {
+          "offset": 1765,
+          "length": 32,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/317"
+        },
+        {
+          "offset": 1801,
+          "length": 43,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/300"
+        },
+        {
+          "offset": 1848,
+          "length": 31,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/284"
+        },
+        {
+          "offset": 1883,
+          "length": 26,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/268"
+        },
+        {
+          "offset": 1911,
+          "length": 17,
+          "type": "bold"
+        },
+        {
+          "offset": 1932,
+          "length": 49,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/328"
+        },
+        {
+          "offset": 1985,
+          "length": 44,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/311"
+        },
+        {
+          "offset": 2033,
+          "length": 47,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/294"
+        },
+        {
+          "offset": 2084,
+          "length": 39,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/279"
+        },
+        {
+          "offset": 2125,
+          "length": 16,
+          "type": "bold"
+        },
+        {
+          "offset": 2145,
+          "length": 41,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/251"
+        },
+        {
+          "offset": 2190,
+          "length": 24,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/213"
+        },
+        {
+          "offset": 2218,
+          "length": 29,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/162"
+        },
+        {
+          "offset": 2251,
+          "length": 52,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/157"
+        },
+        {
+          "offset": 2307,
+          "length": 46,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/21"
+        },
+        {
+          "offset": 2355,
+          "length": 17,
+          "type": "bold"
+        },
+        {
+          "offset": 2376,
+          "length": 26,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/330"
+        },
+        {
+          "offset": 2406,
+          "length": 26,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/313"
+        },
+        {
+          "offset": 2436,
+          "length": 25,
+          "type": "text_link",
+          "url": "https://t.me/chelovek_vs_ai/296"
+        }
+      ],
+      "link_preview_options": {
+        "is_disabled": true
+      },
+      "reply_markup": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "📚 Библиотека: все посты по рубрикам",
+              "url": "https://t.me/+NX-joz_PlAFiNDli"
+            }
+          ]
+        ]
+      }
+    }
+  }
+}
