@@ -1,0 +1,6 @@
+{
+ "method": "getChat",
+ "payload": {
+  "chat_id": "@chelovek_vs_ai"
+ }
+}
