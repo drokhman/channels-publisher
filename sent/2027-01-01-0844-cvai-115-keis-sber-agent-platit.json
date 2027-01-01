@@ -1,0 +1,13 @@
+{
+  "id": "2027-01-01-0844-cvai-115-keis-sber-agent-platit",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 340,
+  "text_message_id": 341,
+  "link": "https://t.me/chelovek_vs_ai/341",
+  "file": "2027-01-01-0844-cvai-115-keis-sber-agent-platit.json",
+  "due_at": "2027-01-01T05:44:00.000Z",
+  "published_at": "2027-01-01T05:44:14.172Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
