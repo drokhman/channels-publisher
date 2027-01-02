@@ -1,0 +1,13 @@
+{
+  "id": "2027-01-02-0813-cvai-116-innov-dash-button",
+  "channel": "Человек VS ИИ",
+  "chat_id": "@chelovek_vs_ai",
+  "photo_message_id": 342,
+  "text_message_id": 343,
+  "link": "https://t.me/chelovek_vs_ai/343",
+  "file": "2027-01-02-0813-cvai-116-innov-dash-button.json",
+  "due_at": "2027-01-02T05:13:00.000Z",
+  "published_at": "2027-01-02T05:14:14.254Z",
+  "published_by": "n8n-server",
+  "workflow": "v3.1"
+}
